@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeraFactoryTexas.com - Future AI Factory Domain for Sale</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --ai-blue: #00d9ff;
+            --ai-purple: #9d4edd;
+            --ai-green: #00ff9d;
+            --ai-red: #ff2a6d;
+            --ai-yellow: #ffd166;
+            --dark-bg: #0a0e1a;
+            --panel-bg: rgba(16, 22, 40, 0.85);
+            --grid-color: rgba(0, 217, 255, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Arial', 'Orbitron', sans-serif;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: #e0f0ff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-image: 
+                linear-gradient(rgba(10, 14, 26, 0.95), rgba(10, 14, 26, 0.95)),
+                url('data:image/svg+xml;utf8,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 50" fill="none" stroke="%2300d9ff" stroke-width="0.5" opacity="0.2"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)"/></svg>');
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* 头部样式 - AI未来感 */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 1px solid rgba(0, 217, 255, 0.3);
+            position: relative;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--ai-blue), transparent);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle at 30% 30%, var(--ai-blue) 0%, var(--ai-purple) 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+        }
+        
+        .logo-icon::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.3) 50%, transparent 70%);
+            animation: ai-shine 3s infinite linear;
+        }
+        
+        .logo-icon i {
+            font-size: 28px;
+            color: white;
+            z-index: 2;
+        }
+        
+        .logo-text {
+            font-size: 2.8rem;
+            font-weight: 900;
+            background: linear-gradient(90deg, var(--ai-blue), var(--ai-green), var(--ai-purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 1px;
+            text-shadow: 0 0 15px rgba(0, 217, 255, 0.3);
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .logo-subtitle {
+            font-size: 1.1rem;
+            color: var(--ai-blue);
+            margin-top: -5px;
+            letter-spacing: 3px;
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .ai-badge {
+            background: rgba(0, 217, 255, 0.1);
+            border: 1px solid var(--ai-blue);
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--ai-blue);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+            box-shadow: 0 0 15px rgba(0, 217, 255, 0.2);
+        }
+        
+        /* 主内容区 */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 80px 0 60px;
+            position: relative;
+        }
+        
+        .hero h1 {
+            font-size: 3.8rem;
+            margin-bottom: 30px;
+            line-height: 1.2;
+            background: linear-gradient(90deg, var(--ai-green), var(--ai-blue));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            max-width: 1000px;
+            font-family: 'Orbitron', sans-serif;
+            text-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            line-height: 1.7;
+            color: #b8e1ff;
+            max-width: 900px;
+            margin-bottom: 50px;
+        }
+        
+        .highlight {
+            color: var(--ai-green);
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(0, 255, 157, 0.5);
+        }
+        
+        .texas-highlight {
+            color: var(--ai-red);
+            font-weight: bold;
+        }
+        
+        /* AI工厂可视化 */
+        .ai-factory-visual {
+            width: 100%;
+            max-width: 900px;
+            height: 350px;
+            margin: 50px auto;
+            position: relative;
+            background: rgba(10, 15, 30, 0.7);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 217, 255, 0.3);
+            box-shadow: 
+                inset 0 0 30px rgba(0, 217, 255, 0.1),
+                0 0 40px rgba(0, 217, 255, 0.2);
+        }
+        
+        .factory-grid {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(0, 217, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 217, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        
+        .data-center {
+            position: absolute;
+            bottom: 60px;
+            width: 80%;
+            left: 10%;
+            height: 180px;
+            background: linear-gradient(to bottom, rgba(20, 30, 60, 0.9), rgba(10, 20, 50, 0.9));
+            border: 2px solid var(--ai-blue);
+            border-radius: 10px 10px 0 0;
+            overflow: hidden;
+        }
+        
+        .server-racks {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            height: 100%;
+            padding: 20px;
+        }
+        
+        .server-rack {
+            width: 40px;
+            height: 80%;
+            background: linear-gradient(to top, #152535, #0e1a2a);
+            border: 1px solid var(--ai-purple);
+            position: relative;
+            border-radius: 5px;
+        }
+        
+        .server-led {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--ai-green);
+            box-shadow: 0 0 10px var(--ai-green);
+            animation: led-blink 2s infinite alternate;
+        }
+        
+        .ai-robot {
+            position: absolute;
+            bottom: 60px;
+            right: 15%;
+            width: 60px;
+            height: 100px;
+        }
+        
+        .robot-body {
+            width: 40px;
+            height: 60px;
+            background: linear-gradient(45deg, #2a3a5a, #1a2a4a);
+            border-radius: 10px;
+            position: relative;
+            left: 10px;
+            border: 2px solid var(--ai-blue);
+        }
+        
+        .robot-head {
+            width: 30px;
+            height: 25px;
+            background: #1a2a4a;
+            border-radius: 8px 8px 0 0;
+            position: absolute;
+            top: -25px;
+            left: 15px;
+            border: 2px solid var(--ai-blue);
+            border-bottom: none;
+        }
+        
+        .robot-eye {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: var(--ai-green);
+            border-radius: 50%;
+            top: 8px;
+            box-shadow: 0 0 10px var(--ai-green);
+            animation: eye-scan 3s infinite alternate;
+        }
+        
+        .eye-left { left: 6px; }
+        .eye-right { right: 6px; }
+        
+        .conveyor {
+            position: absolute;
+            bottom: 40px;
+            width: 70%;
+            left: 15%;
+            height: 10px;
+            background: #2a3a5a;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .conveyor-belt {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                90deg,
+                transparent,
+                transparent 20px,
+                var(--ai-blue) 20px,
+                var(--ai-blue) 40px
+            );
+            animation: conveyor-move 5s linear infinite;
+        }
+        
+        .data-stream {
+            position: absolute;
+            top: 20px;
+            left: 5%;
+            width: 90%;
+            height: 30px;
+            overflow: hidden;
+        }
+        
+        .data-bit {
+            position: absolute;
+            color: var(--ai-green);
+            font-family: 'Orbitron', monospace;
+            font-size: 1.2rem;
+            animation: data-flow 4s linear infinite;
+        }
+        
+        /* 域名详情 */
+        .domain-details {
+            background: var(--panel-bg);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 60px 0;
+            border: 1px solid rgba(0, 217, 255, 0.3);
+            box-shadow: 
+                0 10px 40px rgba(0, 40, 120, 0.3),
+                inset 0 0 30px rgba(0, 217, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .details-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--ai-blue);
+            font-family: 'Orbitron', sans-serif;
+            position: relative;
+        }
+        
+        .details-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--ai-green), transparent);
+        }
+        
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .detail-card {
+            background: rgba(10, 18, 40, 0.9);
+            border-radius: 15px;
+            padding: 35px 25px;
+            text-align: center;
+            border: 1px solid rgba(0, 217, 255, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .detail-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--ai-blue), var(--ai-green));
+        }
+        
+        .detail-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 217, 255, 0.2);
+            border-color: var(--ai-blue);
+        }
+        
+        .detail-icon {
+            font-size: 3rem;
+            color: var(--ai-blue);
+            margin-bottom: 25px;
+            filter: drop-shadow(0 0 10px rgba(0, 217, 255, 0.5));
+        }
+        
+        .detail-title {
+            font-size: 1.6rem;
+            color: var(--ai-green);
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .detail-text {
+            color: #b8e1ff;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        /* 价格分期 */
+        .pricing-section {
+            background: var(--panel-bg);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 60px 0;
+            text-align: center;
+            border: 1px solid rgba(0, 217, 255, 0.3);
+            box-shadow: 
+                0 10px 40px rgba(0, 40, 120, 0.3),
+                inset 0 0 30px rgba(0, 217, 255, 0.05);
+            position: relative;
+        }
+        
+        .pricing-title {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: var(--ai-blue);
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .total-price {
+            font-size: 4.2rem;
+            font-weight: 900;
+            color: var(--ai-yellow);
+            margin: 30px 0;
+            text-shadow: 0 0 20px rgba(255, 209, 102, 0.5);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 2px;
+        }
+        
+        .payment-plan {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 50px 0;
+        }
+        
+        .payment-phase {
+            flex: 1;
+            min-width: 280px;
+            background: rgba(10, 20, 40, 0.8);
+            border-radius: 15px;
+            padding: 30px 25px;
+            border: 1px solid rgba(0, 200, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .payment-phase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--ai-green), var(--ai-blue));
+        }
+        
+        .phase-number {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background: var(--ai-blue);
+            color: white;
+            border-radius: 50%;
+            line-height: 45px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            box-shadow: 0 0 15px rgba(0, 217, 255, 0.5);
+        }
+        
+        .phase-price {
+            font-size: 2.5rem;
+            color: var(--ai-green);
+            font-weight: 700;
+            margin: 15px 0;
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .phase-description {
+            color: #b8e1ff;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .price-note {
+            color: #8bb9fe;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            font-style: italic;
+        }
+        
+        /* 联系区 */
+        .contact-section {
+            background: var(--panel-bg);
+            border-radius: 20px;
+            padding: 60px 50px;
+            margin: 60px 0;
+            text-align: center;
+            border: 1px solid rgba(0, 217, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 30%, rgba(0, 217, 255, 0.05) 0%, transparent 70%);
+        }
+        
+        .contact-title {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: var(--ai-blue);
+            font-family: 'Orbitron', sans-serif;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .contact-email {
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 1.8rem;
+            color: var(--ai-yellow);
+            background: rgba(255, 209, 102, 0.1);
+            padding: 20px 40px;
+            border-radius: 12px;
+            text-decoration: none;
+            margin: 40px 0;
+            transition: all 0.3s;
+            border: 1px solid rgba(255, 209, 102, 0.3);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .contact-email:hover {
+            background: rgba(255, 209, 102, 0.2);
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 209, 102, 0.3);
+        }
+        
+        .urgency-note {
+            color: var(--ai-red);
+            font-size: 1.2rem;
+            margin-top: 30px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 60px 0 50px;
+            border-top: 1px solid rgba(0, 217, 255, 0.2);
+            color: #8bb9fe;
+            font-size: 1rem;
+            position: relative;
+        }
+        
+        .footer-logo {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--ai-blue);
+            margin-bottom: 20px;
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        /* 动画 */
+        @keyframes ai-shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        
+        @keyframes led-blink {
+            0% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+        
+        @keyframes eye-scan {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(10px); }
+        }
+        
+        @keyframes conveyor-move {
+            0% { background-position: 0 0; }
+            100% { background-position: 40px 0; }
+        }
+        
+        @keyframes data-flow {
+            0% { transform: translateX(-100px); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateX(1000px); opacity: 0; }
+        }
+        
+        /* 响应式 */
+        @media (max-width: 1100px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .logo-text {
+                font-size: 2.2rem;
+            }
+            
+            .ai-factory-visual {
+                height: 300px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .logo-text {
+                font-size: 1.8rem;
+            }
+            
+            .ai-badge {
+                padding: 10px 15px;
+                font-size: 0.8rem;
+            }
+            
+            .details-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .payment-plan {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .payment-phase {
+                width: 100%;
+                max-width: 400px;
+            }
+            
+            .ai-factory-visual {
+                height: 250px;
+            }
+            
+            .contact-email {
+                font-size: 1.4rem;
+                padding: 15px 30px;
+            }
+            
+            .total-price {
+                font-size: 3.2rem;
+            }
+            
+            .domain-details,
+            .pricing-section,
+            .contact-section {
+                padding: 40px 25px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+            
+            .logo-text {
+                font-size: 1.5rem;
+            }
+            
+            .logo-icon {
+                width: 45px;
+                height: 45px;
+            }
+            
+            .logo-icon i {
+                font-size: 20px;
+            }
+            
+            .details-title,
+            .pricing-title,
+            .contact-title {
+                font-size: 1.9rem;
+            }
+            
+            .total-price {
+                font-size: 2.8rem;
+            }
+            
+            .footer-logo {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div>
+                    <div class="logo-text">TERAFACTORYTEXAS.COM</div>
+                    <div class="logo-subtitle">TERA + FACTORY + TEXAS</div>
+                </div>
+            </div>
+            <div class="ai-badge">
+                <i class="fas fa-brain"></i> AI FACTORY DOMAIN
+            </div>
+        </header>
+        
+        <main>
+            <section class="hero">
+                <h1>The Future of AI-Powered Manufacturing in Texas</h1>
+                <p><span class="highlight">TeraFactoryTexas.com</span> represents the next generation of intelligent manufacturing - massive-scale, AI-driven production facilities in the industrial heartland of <span class="texas-highlight">Texas</span>. Perfect for companies pioneering <span class="highlight">autonomous factories</span>, <span class="highlight">smart manufacturing</span>, and <span class="highlight">Industry 4.0</span> solutions.</p>
+                
+                <div class="ai-factory-visual">
+                    <div class="factory-grid"></div>
+                    <div class="data-center">
+                        <div class="server-racks">
+                            <div class="server-rack">
+                                <div class="server-led" style="top: 20px; left: 5px; animation-delay: 0s;"></div>
+                                <div class="server-led" style="top: 40px; left: 5px; animation-delay: 0.5s;"></div>
+                                <div class="server-led" style="top: 60px; left: 5px; animation-delay: 1s;"></div>
+                            </div>
+                            <div class="server-rack">
+                                <div class="server-led" style="top: 15px; left: 5px; animation-delay: 0.2s;"></div>
+                                <div class="server-led" style="top: 35px; left: 5px; animation-delay: 0.7s;"></div>
+                                <div class="server-led" style="top: 55px; left: 5px; animation-delay: 1.2s;"></div>
+                            </div>
+                            <div class="server-rack">
+                                <div class="server-led" style="top: 25px; left: 5px; animation-delay: 0.4s;"></div>
+                                <div class="server-led" style="top: 45px; left: 5px; animation-delay: 0.9s;"></div>
+                                <div class="server-led" style="top: 65px; left: 5px; animation-delay: 1.4s;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="ai-robot">
+                        <div class="robot-body"></div>
+                        <div class="robot-head">
+                            <div class="robot-eye eye-left"></div>
+                            <div class="robot-eye eye-right"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="conveyor">
+                        <div class="conveyor-belt"></div>
+                    </div>
+                    
+                    <div class="data-stream">
+                        <div class="data-bit" style="animation-delay: 0s;">101101</div>
+                        <div class="data-bit" style="animation-delay: 0.5s;">AI_001</div>
+                        <div class="data-bit" style="animation-delay: 1s;">TEXAS</div>
+                        <div class="data-bit" style="animation-delay: 1.5s;">011010</div>
+                        <div class="data-bit" style="animation-delay: 2s;">FACTORY</div>
+                        <div class="data-bit" style="animation-delay: 2.5s;">100111</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="domain-details">
+                <h2 class="details-title">Strategic AI Manufacturing Domain</h2>
+                
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="detail-title">AI-Powered Manufacturing</div>
+                        <div class="detail-text">"TeraFactory" implies massive-scale intelligent production powered by artificial intelligence and machine learning algorithms.</div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="detail-title">Texas Advantage</div>
+                        <div class="detail-text">Texas offers massive industrial space, favorable business regulations, and is becoming the new hub for advanced manufacturing in the USA.</div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <i class="fas fa-chart-network"></i>
+                        </div>
+                        <div class="detail-title">Future-Ready Branding</div>
+                        <div class="detail-text">This domain positions your company at the forefront of the next industrial revolution - autonomous, connected, and intelligent manufacturing.</div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div class="detail-title">Industrial Scale</div>
+                        <div class="detail-text">"Tera" signifies trillion-level operations, perfect for companies planning massive production facilities, gigafactories, or industrial parks.</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="pricing-section">
+                <h2 class="pricing-title">Domain Price & Payment Plan</h2>
+                <div class="total-price">$1,200</div>
+                
+                <div class="payment-plan">
+                    <div class="payment-phase">
+                        <div class="phase-number">1</div>
+                        <div class="phase-price">$400</div>
+                        <div class="phase-description">
+                            Initial deposit to secure domain
+                            <br>Domain transfer preparation
+                            <br>Escrow.com setup
+                        </div>
+                    </div>
+                    
+                    <div class="payment-phase">
+                        <div class="phase-number">2</div>
+                        <div class="phase-price">$400</div>
+                        <div class="phase-description">
+                            30-day payment
+                            <br>Transfer process initiation
+                            <br>Ownership verification
+                        </div>
+                    </div>
+                    
+                    <div class="payment-phase">
+                        <div class="phase-number">3</div>
+                        <div class="phase-price">$400</div>
+                        <div class="phase-description">
+                            Final payment (60 days)
+                            <br>Complete domain transfer
+                            <br>Full ownership transfer
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="price-note">
+                    <i class="fas fa-shield-alt"></i> All transactions secured through Escrow.com. Payment schedule can be adjusted.
+                </div>
+            </section>
+            
+            <section class="contact-section">
+                <h2 class="contact-title">Acquire This AI Factory Domain</h2>
+                <p style="font-size: 1.4rem; color: #b8e1ff; max-width: 900px; margin: 0 auto 35px; position: relative; z-index: 2;">
+                    Contact me to purchase TeraFactoryTexas.com or to discuss this premium domain for your AI manufacturing venture.
+                </p>
+                
+                <a href="mailto:joshua369x@gmail.com" class="contact-email">
+                    <i class="fas fa-envelope"></i>
+                    joshua369x@gmail.com
+                </a>
+                
+                <p style="margin-top: 25px; color: #8bb9fe; font-size: 1.2rem; position: relative; z-index: 2;">
+                    Please include your offer or inquiry. I respond to serious inquiries within 24 hours.
+                </p>
+                
+                <div class="urgency-note">
+                    <i class="fas fa-exclamation-triangle"></i> Texas is rapidly becoming the epicenter of advanced manufacturing in America
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <div class="footer-logo">TERAFACTORYTEXAS.COM</div>
+            <p>Premium Domain for AI-Powered Manufacturing Facilities in Texas</p>
+            <p style="margin-top: 25px;">&copy; 2023 TeraFactoryTexas.com Domain Sale. All rights reserved.</p>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #6b9bff;">Domain sale conducted by owner | Direct purchase inquiries only</p>
+        </footer>
+    </div>
+
+    <script>
+        // 添加AI工厂动态效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const dataStream = document.querySelector('.data-stream');
+            
+            // 创建更多数据流
+            const dataBits = ['AI_TEXAS', '010101', 'FACTORY', 'AUTONOMOUS', 'ROBOTICS', 'ML_MODEL', 'PRODUCTION', 'INDUSTRY40'];
+            
+            dataBits.forEach((bit, index) => {
+                const dataElement = document.createElement('div');
+                dataElement.className = 'data-bit';
+                dataElement.textContent = bit;
+                dataElement.style.animationDelay = `${index * 0.7}s`;
+                dataElement.style.top = `${Math.random() * 20 + 5}px`;
+                dataStream.appendChild(dataElement);
+            });
+            
+            // 添加更多服务器LED
+            const serverRacks = document.querySelectorAll('.server-rack');
+            serverRacks.forEach(rack => {
+                for(let i = 0; i < 6; i++) {
+                    const led = document.createElement('div');
+                    led.className = 'server-led';
+                    
+                    const top = 10 + i * 12;
+                    const left = Math.random() > 0.5 ? 5 : 27;
+                    const delay = Math.random() * 2;
+                    
+                    led.style.top = `${top}px`;
+                    led.style.left = `${left}px`;
+                    led.style.animationDelay = `${delay}s`;
+                    
+                    // 随机颜色
+                    const colors = ['#00ff9d', '#00d9ff', '#9d4edd'];
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    led.style.background = color;
+                    led.style.boxShadow = `0 0 10px ${color}`;
+                    
+                    rack.appendChild(led);
+                }
+            });
+            
+            // 添加背景AI网格效果
+            const body = document.body;
+            for(let i = 0; i < 15; i++) {
+                const dot = document.createElement('div');
+                dot.style.position = 'fixed';
+                dot.style.zIndex = '1';
+                
+                // 随机位置
+                dot.style.left = Math.random() * 100 + 'vw';
+                dot.style.top = Math.random() * 100 + 'vh';
+                
+                // 随机大小
+                const size = Math.random() * 4 + 1;
+                dot.style.width = `${size}px`;
+                dot.style.height = `${size}px`;
+                
+                // 随机颜色
+                const colors = ['#00d9ff', '#00ff9d', '#9d4edd'];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                dot.style.background = color;
+                dot.style.borderRadius = '50%';
+                dot.style.opacity = Math.random() * 0.3 + 0.1;
+                dot.style.boxShadow = `0 0 ${size * 3}px ${color}`;
+                
+                // 脉动动画
+                dot.style.animation = `pulse ${Math.random() * 3 + 2}s infinite alternate`;
+                
+                body.appendChild(dot);
+            }
+            
+            // 添加脉动动画
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes pulse {
+                    0% { opacity: 0.1; transform: scale(1); }
+                    100% { opacity: 0.4; transform: scale(1.5); }
+                }
+            `;
+            document.head.appendChild(style);
+            
+            // 价格闪烁效果
+            const priceElement = document.querySelector('.total-price');
+            let priceOriginal = true;
+            
+            setInterval(() => {
+                if (priceOriginal) {
+                    priceElement.textContent = '$1,199';
+                    priceElement.style.color = '#ff2a6d';
+                    priceElement.style.textShadow = '0 0 20px rgba(255, 42, 109, 0.5)';
+                } else {
+                    priceElement.textContent = '$1,200';
+                    priceElement.style.color = '#ffd166';
+                    priceElement.style.textShadow = '0 0 20px rgba(255, 209, 102, 0.5)';
+                }
+                priceOriginal = !priceOriginal;
+            }, 3500);
+            
+            // 添加打字机效果到标题
+            const heroTitle = document.querySelector('.hero h1');
+            const originalText = heroTitle.textContent;
+            heroTitle.textContent = '';
+            let charIndex = 0;
+            
+            function typeWriter() {
+                if (charIndex < originalText.length) {
+                    heroTitle.textContent += originalText.charAt(charIndex);
+                    charIndex++;
+                    setTimeout(typeWriter, 50);
+                }
+            }
+            
+            // 延迟开始打字效果
+            setTimeout(typeWriter, 1000);
+        });
+    </script>
+</body>
+</html>
